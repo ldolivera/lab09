@@ -1,0 +1,41 @@
+{
+  "alunos": [
+    {
+      "nome": "Leandro Dias",
+      "nota": 9.0,
+      "status": "Aprovado"
+    },
+    {
+      "nome": "Pobre Juan",
+      "nota": 8.5,
+      "status": "Aprovado"
+    },
+    {
+      "nome": "Lucsa Fernandes",
+      "nota": 8.2,
+      "status": "Aprovado"
+    },
+    {
+      "nome": "Caio Martins",
+      "nota": 7.9,
+      "status": "Aprovado"
+    },
+    {
+      "nome": "Gabriel Scoralik",
+      "nota": 8.7,
+      "status": "Aprovado"
+    },
+    {
+      "nome": "Alvaro Dias",
+      "nota": 9.3,
+      "status": "Aprovado"
+    }
+  ],
+  "estatisticas": {
+    "maior": 9.3,
+    "media": 8.6,
+    "menor": 7.9,
+    "total": 6
+  },
+  "turma": "2026.1"
+}
